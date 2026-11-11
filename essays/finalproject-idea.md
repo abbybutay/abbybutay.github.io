@@ -19,6 +19,7 @@ The solution: The Maintenance Reporter allows students to make an account and re
 - Byrant Baptista
 - Justin Carmerlingo
 - Abigail Butay
+- Peter Nguyen
 
 # Approach
 After making an account and logging in, students can submit a report on something that is broken or under renovation on campus. The report can include the location, description, alternate solutions, and a photo of the issue.
