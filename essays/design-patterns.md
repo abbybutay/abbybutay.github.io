@@ -33,17 +33,21 @@ An example of a singleton design pattern is a database connection manager, which
 
 # Putting it to Use
 
-In my group project, Manoa Maintenance, Prisma is used, which is ORM that allows the application to interact with its PostgreSQL database. Instead of unnecessarily creating new Prisma Client instances throughout the application, different parts of the project can import and reuse a shared instance.
+In my group project, Manoa Maintenance, Prisma is used, which is ORM that allows the application to interact with its PostgreSQL database. Instead of unnecessarily creating new Prisma Client instances throughout the application, different parts of the project can import and reuse a shared instance. This is a demonstrates the singleton pattern because it reuses an existing instance instead of repeatedly creating new ones within the same development runtime.
 
 Here's the line from prisma.ts that gurantees one instance. 
 
 `const prisma = globalForPrisma.prisma ?? new PrismaClient({ adapter });`
 
-This line of code means that if `globalForPrisma.prisma` already exists, reuse it. Otherwise, create a new Prisma Client instance.
+This line of code above means that if `globalForPrisma.prisma` already exists, reuse it. Otherwise, create a new Prisma Client instance.
 
-`if (process.env.NODE_ENV !== 'production') {
+```
+if (process.env.NODE_ENV !== 'production') {
   globalForPrisma.prisma = prisma;
-}`
+}
+```
+
+The if statement above aves the Prisma Client instance in the global object during development so it can be reused when Next.js reloads the code.
 
 ## AI Use
 ChatGPT was used to help explain prisma.ts.
