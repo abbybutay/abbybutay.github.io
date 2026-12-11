@@ -15,6 +15,8 @@ Design patterns are reusable solutions that act as templates for software design
 
 # No Duplicates Allowed: Singleton
 
+<img class="img-fluid" src="../img/singleton.png">
+
 [Geeks for Geeks](https://www.geeksforgeeks.org/system-design/singleton-design-pattern/) helped me understand the singleton pattern, which is an example of a design pattern. With this, a class has only one instance and has a global access point. 
 
 Advantages:
