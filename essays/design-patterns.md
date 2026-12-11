@@ -47,7 +47,7 @@ if (process.env.NODE_ENV !== 'production') {
 }
 ```
 
-The if statement above aves the Prisma Client instance in the global object during development so it can be reused when Next.js reloads the code.
+The if statement above saves the Prisma Client instance in the global object during development so it can be reused when Next.js reloads the code.
 
 Although the application reuses a shared Prisma Client instance, this does not mean there is only one instance across the entire deployed website. Vercel can run multiple serverless instances, each with its own Prisma Client. The Singleton implementation primarily helps prevent unnecessary client creation within the same runtime, particularly when developing the website locally. 
 
