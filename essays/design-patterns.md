@@ -35,9 +35,9 @@ My group project, Manoa Maintenance, Prisma is used, which is ORM that allows th
 
 Here's the line from prisma.ts that gurantees one instance. 
 
-''const prisma = globalForPrisma.prisma ?? new PrismaClient({ adapter });''
+`'const prisma = globalForPrisma.prisma ?? new PrismaClient({ adapter });`
 
-This line of code means that if 'globalForPrisma.prisma' already exists, reuse it. Otherwise, create a new Prisma Client instance.
+This line of code means that if `globalForPrisma.prisma` already exists, reuse it. Otherwise, create a new Prisma Client instance.
 
 ## AI Use
 Used ChatGPT to help explain prisma.ts
