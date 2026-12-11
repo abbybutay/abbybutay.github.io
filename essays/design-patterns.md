@@ -15,7 +15,7 @@ Design patterns are reusable solutions that act as templates for software design
 
 # No Duplicates Allowed: Singleton
 
-One example of a design pattern the singleton pattern. With this, a class has only one instance and has a global access point. 
+[Geeks for Geeks](https://www.geeksforgeeks.org/system-design/singleton-design-pattern/) helped me understand the singleton pattern, which is an example of a design pattern. With this, a class has only one instance and has a global access point. 
 
 Advantages:
 - One instance with a single point of access can reduce errors caused by multiple instances
@@ -25,9 +25,19 @@ Disadvantages:
 - May cause tight coupling, multiple classes depend on a global instance (also causes issues with testing)
 - Creates hidden dependencies
 
-Multithreading may cause a problem called race condition. This happens when multiple threads access the Singleton instance at the same time. It'll no longer be a singleton since multiple instances will to be created. 
+Something interesting I learned is that multithreading may cause a problem called race condition. This happens when multiple threads access the Singleton instance at the same time. It'll no longer be a singleton since multiple instances will to be created. 
 
 An example of a singleton design pattern is a database connection manager, which uses a single point for database access. This means that a single database connection is used for multiple objects.
 
 # Putting it to Use
 
+My group project, Manoa Maintenance, Prisma is used, which is ORM that allows the application to interact with its PostgreSQL database. Instead of unnecessarily creating new Prisma Client instances throughout the application, different parts of the project can import and reuse a shared instance.
+
+Here's the line from prisma.ts that gurantees one instance. 
+
+''const prisma = globalForPrisma.prisma ?? new PrismaClient({ adapter });''
+
+This line of code means that if 'globalForPrisma.prisma' already exists, reuse it. Otherwise, create a new Prisma Client instance.
+
+## AI Use
+Used ChatGPT to help explain prisma.ts
