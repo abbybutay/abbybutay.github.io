@@ -9,8 +9,6 @@ labels:
   - Design Patterns
 ---
 
-# Abstraction as a Blueprint: Design Patterns
-
 Design patterns are reusable solutions that act as templates for software design problems, which makes development more easier and saves time. Another helpful thing is that it provides a common language, making it easier for developers to communicate. It may sound similar to code snippets, but design patterns are not code that you can copy and paste. Instead, it's a way to structure your code and adapt proven blueprints to fit the specific problem you're solving.
 
 # No Duplicates Allowed: Singleton
