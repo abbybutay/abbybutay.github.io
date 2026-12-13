@@ -20,4 +20,4 @@ After I read the effort estimation assignment, I learned about the WakaTime exte
 
 # Changing Estimation For Next TIme
 
-I would make sure to use WakaTime at the beginning. 
+I would make sure to use WakaTime and record estimated effort at the beginning. 
