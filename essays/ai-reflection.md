@@ -31,7 +31,7 @@ The main thing I strugglede with essays is not writing enough, I used ChatGPT to
 
 6. Learning a concept / tutorial
 
-7.  Answering a question in class or in Discord
+7. Answering a question in class or in Discord
 
 8. Asking or answering a smart-question
 
@@ -46,3 +46,9 @@ The main thing I strugglede with essays is not writing enough, I used ChatGPT to
 13. Quality assurance
 
 14. Other uses in ICS 314 not listed
+
+# Impact on Learning and UNderstanding
+
+# Practical Applications
+
+# Challenges and Opportunities
