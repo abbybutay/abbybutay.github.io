@@ -18,34 +18,39 @@ I have used ChatGPT and Claude
 
 # Personal Experience with AI
 1. Experience quizzes
-I did not use AI for experience quizzes. 
+I did not use AI for experience quizzes because a video of the solution was provided. 
 
 2. Practice quizzes
 
 3. Quizzes
 
-4. Essays
+
+5. Essays
 The main thing I strugglede with essays is not writing enough, I used ChatGPT to come up with questions that are relevent to the essay.
 
-5. Final project
+6. Final project
+I used ChatGPT to fix problems with my local repo such as "Failed to load exernal module @prisma/client." I provided a screenshot of the error and asked how to fix it.  
 
-6. Learning a concept / tutorial
+7. Learning a concept / tutorial
+I did not use AI because there's other resources I could use. 
 
-7. Answering a question in class or in Discord
+9. Answering a question in class or in Discord
 
-8. Asking or answering a smart-question
+10. Asking or answering a smart-question
 
-9. Coding example e.g. “give an example of using Underscore .pluck”
 
-10. Explaining code
+11. Coding example
 
-11. Writing code
+12. Explaining code
 
-12. Documenting code
+13. Writing code
 
-13. Quality assurance
+14. Documenting code
+I didn't use AI for this because I could easily do it myself.
 
-14. Other uses in ICS 314 not listed
+15. Quality assurance
+
+16. Other uses in ICS 314 not listed
 
 # Impact on Learning and UNderstanding
 
