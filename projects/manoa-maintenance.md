@@ -7,6 +7,8 @@ date: 2026
 published: false
 labels:
   - Software engineering
+  - React
+  - Next.js
 summary: "ICS 314 web application group project."
 ---
 
