@@ -64,11 +64,14 @@ AI has both positively and negatively impacted me. Without it, I wouldn't be abl
 I learned that AI is being used in the medical field. It can spot signs of conditions effiectly, such as lung cancer. It can also do medical coding and biling. Though there are ethical concerns because of data privacy. 
 
 # Challenges and Opportunities
-
+A limitation I encountered is having to adjust certain elements in the code so that it displays correctly in the application. Also, having AI give a solution without me asking to explain it probably affected me negatively. I think AI would be useful to create quizzes/assignments for a student when they're struggling with a certain topic. 
 
 # Comparative Analysis
 
+
 # Future Considerations
+
+THe problem to be concerned about the most is students having AI do assignments without understanding it. 
 
 # Conclusion
 Overall, AI should be used to explain things you don't understand. You won't learn anything if AI does everything. 
