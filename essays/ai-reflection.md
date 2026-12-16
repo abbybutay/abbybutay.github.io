@@ -52,16 +52,24 @@ Like what I said, I used AI to write code for quizzes and the final project. I a
 I didn't use AI for this because I could do it myself.
 
 13. Quality assurance
-This is probably where I used AI the most, where I asked it to fix errors. 
+This is probably where I used AI the most, where I asked it to fix errors. For my final project local repo, I asked ChatGPT how to fix "There was a problem with the server configuration."
 
-18. Other uses in ICS 314 not listed
+14. Other uses in ICS 314 not listed
 I haven't used AI any other way. 
 
-# Impact on Learning and UNderstanding
-
-
-Overall AI should be used to explain things you don't understand. You won't learn anything if AI does everything. 
+# Impact on Learning and Understanding
+AI has both positively and negatively impacted me. Without it, I wouldn't be able to fix Next.js errors. However, I relied on it to do assignments quickly. 
 
 # Practical Applications
+I learned that AI is being used in the medical field. It can spot signs of conditions effiectly, such as lung cancer. It can also do medical coding and biling. Though there are ethical concerns because of data privacy. 
 
 # Challenges and Opportunities
+
+
+# Comparative Analysis
+
+# Future Considerations
+
+# Conclusion
+Overall, AI should be used to explain things you don't understand. You won't learn anything if AI does everything. 
+
