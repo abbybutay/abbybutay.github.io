@@ -22,7 +22,7 @@ I did not use AI for experience quizzes because I wanted to do it myself and a v
 I did not use AI at first, but when quizzes got longer, I had to use it to fix errors. For example, the `createdb'` command wasn't working for me and I asked why it wasn't working. ChatGPT said that I had to use `createdb -U postgres`, which I used for the rest of the quizzes that needed a database. For the website quizzes, ChatGPT was useful for replicating it in Bootstrap 5 and fixing errors in Next.js. 
 
 3. Quizzes
-Similar to practice quizzes, 
+Similar to practice quizzes, I didn't use AI at the beginning, but only for the longer quizzes. I used it when the quiz has Next.js.
 
 5. Essays
 The main thing I struggled with essays is not writing enough. I used ChatGPT to come up with questions that are relevent to the essay so that I'll be able to answer those and write more. 
