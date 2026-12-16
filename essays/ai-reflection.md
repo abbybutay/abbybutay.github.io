@@ -12,6 +12,8 @@ labels:
 
 # AI in Education
 
+<img class="img-fluid" src="../img/ai.jpg">
+
 Ever since ChatGPT released in 2022, AI has been used by both students and educators. It has its benefits, such as simply explaining a difficult topic, but AI has a huge drawback on learning, which is letting it do all the work instead of understanding. AI use related to software engineering can do things such as explaining topics, fast code generation, and fixing bugs. Throughout the semeester, I have used ChatGPT and Claude to do these things. Today, the capabilities of AI has improved massively and could even create functioning websites and games, which I've seen recently in social media. 
 
 # Personal Experience with AI
