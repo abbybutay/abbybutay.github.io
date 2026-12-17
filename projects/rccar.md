@@ -4,7 +4,7 @@ type: project
 image: img/car.jpeg
 title: "Simple RC Car"
 date: 2025
-published: true
+published: false
 labels:
   - Electronics
 summary: "An RC car kit I was able to build."
