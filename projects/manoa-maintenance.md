@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/car.jpeg
+image: img/mmlogo.png
 title: "Manoa Maintenance"
 date: 2026
 published: false
