@@ -12,7 +12,7 @@ labels:
 summary: "A web application to report maintenance issues."
 ---
 
-<img class="img-fluid" src="../img/car1.png">
+<img class="img-fluid" src="../img/.png">
 
 [Manoa Maintenance](https://manoa-maintenance.vercel.app/) is a web application that allows users to report maintenance issues for awareness. I created this with Byrant Baptista, Justin Carmerlingo, and Peter Nguyen using Next.js, Bootstrap 5, TypeScript, React, PostgreSQL, Prisma, and Vercel. In the website, users will create a account and post any facilities that are under maintenance or broken, such as bathrooms, water fountains, vending machinece, etc. It started as a Next.js application and was later deployed on Vercel. More information about the project can be found [here](https://manoa-maintenance.github.io/). 
 
