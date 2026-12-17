@@ -60,21 +60,19 @@ This is probably where I used AI the most, where I asked it to fix errors. For m
 I haven't used AI any other way. 
 
 # Impact on Learning and Understanding
-AI has both positively and negatively impacted me. Without it, I wouldn't be able to fix Next.js errors. However, I relied on it to do assignments quickly. 
+AI has both positively and negatively impacted me. Without it, I wouldn't be able to fix Next.js errors. However, I relied on it to do assignments quickly. I focused more on getting the code to work rather than understanding why the solution worked.
 
 # Practical Applications
 I learned that AI is being used in the medical field. It can spot signs of conditions effiectly, such as lung cancer. It can also do medical coding and biling. Though there are ethical concerns because of data privacy. 
 
 # Challenges and Opportunities
-A limitation I encountered is having to adjust certain elements in the code so that it displays correctly in the application. Also, having AI give a solution without me asking to explain it probably affected me negatively. I think AI would be useful to create quizzes/assignments for a student when they're struggling with a certain topic. 
+A limitation I encountered is having to adjust certain elements in the code so that it displays correctly in the application. So AI doesn't always give the correct answer. Also, having AI give a solution without me asking to explain it probably affected me negatively. I think AI would be useful to create custom quizzes/assignments for a student when they're struggling with a certain topic. Another thing AI can do is instead of asking for answers, ask for hints. 
 
 # Comparative Analysis
-
+Traditional learning includes understanding concepts through lectures and hands-on assignments. Students also have opportunities to ask instructors or classmates for help. However, with AI, students receive immediate answers. It's up to the student to decide if they want to understand the subject. Relying too much on AI can negatively affect knowledge retention because students might copy solutions without understanding how to get that solution, which is an important part in learning. 
 
 # Future Considerations
-
-THe problem to be concerned about the most is students having AI do assignments without understanding it. 
+THe problem to be concerned about the most is students having AI do assignments without understanding it. AI should be used as a learning assistant rather than a replacement for learning. To prevent students from copying answers form AI, maybe the instructor should requre students to explain their solution, which is what I did in my ICS 211 class. 
 
 # Conclusion
-Overall, AI should be used to explain things you don't understand. You won't learn anything if AI does everything. 
-
+Overall, AI can be a useful tool in software engineering education when used correctly. From my experience in ICS 314, it helped me troubleshoot Next.js errors and understand concepts that I struggled with. However, I also realized that relying on AI too much can negatively affect my learning. Students should use AI to explain unfamiliar concepts and guide them through problems rather than having it complete assignments for them.
