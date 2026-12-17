@@ -4,7 +4,7 @@ type: project
 image: img/mmlogo.png
 title: "Manoa Maintenance"
 date: 2026
-published: false
+published: true
 labels:
   - Software engineering
   - React
