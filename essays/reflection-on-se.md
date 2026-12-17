@@ -8,6 +8,7 @@ published: false
 labels:
   - Software Engineering
 ---
+<img class="img-fluid" src="../img/softe.jpg">
 
 # Introduction
 Before taking ICS 314, I mainly thought software engineering was just about writing code and developing applications. However, throughout this course, I found that it involves collaboration, managing projects, using development tools, and creating software that is maintainable .I learned about different concepts and tools that are used in professional software development, which helped me better understand the process of building software.
