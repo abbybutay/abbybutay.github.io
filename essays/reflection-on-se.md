@@ -21,5 +21,7 @@ A development environment is a workspace that allows developers to test applicat
 
 Another thing I learned is that development environments are important for maintaining consistency when working with other developers. For example, when working on a group project, everyone needs to have the necessary dependencies and configurations installed to run the application. I encountered situations where my application would not work because of configuration or dependency issues. This helped me understand why setting up a development environment correctly is important. These environments are also used outside web development, such as creating mobile applications, desktop software, and video games.
 
+# Conclusion
+ICS 314 has helped me understand that software engineering involves more than just writing code and developing applications. I learned about the importance of collaboration through open-source development and the tools needed to develop software. These concepts can be applied to different types of software projects, not just web applications. Although I still have more to learn, I feel that this course has given me a better understanding of the software development process and prepared me for future projects.
 
 
