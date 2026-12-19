@@ -6,7 +6,7 @@ title: "Manoa Maintenance"
 date: 2026
 published: true
 labels:
-  - Software engineering
+  - Software Engineering
   - React
   - Next.js
 summary: "A web application to report maintenance issues."
