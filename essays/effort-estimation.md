@@ -24,4 +24,4 @@ I think tracking actual effort was useful with WakaTime because it gave me a bet
 # Changing Estimation For Next Time
 In the future, I would make sure to estimate the effort required before starting an issue and use WakaTime. For non-coding activities, I would record the time spent researching, planning, and troubleshooting instead of relying on my memory. 
 
-### AI wasn't used for estimating or tracking effort. 
+AI wasn't used for estimating or tracking effort. 
