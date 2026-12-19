@@ -48,7 +48,7 @@ Similar to #6, there were plenty of other resources I could turn to. I chose to 
 AI has been useful for this topic, but I mostly asked it to explain its own code. For EUT03, I asked ChatGPT to explain the code for the `isValidEmail` function line by line. 
 
 ## 11. Writing code
-I did not use AI that much for writing code earlier in the semester. However, like I said before, I used AI to write code for quizzes and the final project. I asked Claude "In the admin's dashboard, add a new panel that Posts Reported as Spam and it displays posts reported as spam with the number of how many people reported it as spam, the post with the most reports is displayed at the top." 
+I did not use AI that much for writing code earlier in the semester. However, like I said before, I used AI to write code later on for quizzes and the final project. I asked Claude "In the admin's dashboard, add a new panel that Posts Reported as Spam and it displays posts reported as spam with the number of how many people reported it as spam, the post with the most reports is displayed at the top." 
 
 ## 12. Documenting code
 I didn't use AI for this because I could do it myself.
