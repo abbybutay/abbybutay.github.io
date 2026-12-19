@@ -4,14 +4,14 @@ type: essay
 title: "Reflection on Effort Estimation"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-11
-published: false
+published: true
 labels:
   - Software Engineering
   - Project Planning
 ---
 
 # Making Effort Estimates
-I made my effort estimates by looking at the requirements of each task and trying to determine how much time each part would take by using my best guess. I also used my estimation log for the WODs as a reference. For coding, I considered how long it would take to implement changes, while for non-coding, I considered the time needed to understand the existing code, plan changes, and figure out what needed to be done. 
+I made my effort estimates by looking at the requirements of each task and trying to determine how much time each part would take by using my best guess. I also used my estimation log from the WODs as a reference. For coding, I considered how long it would take to implement changes, while for non-coding, I considered the time needed to understand the existing code, plan changes, and figure out what needed to be done. 
 
 # Estimating in Advance
 I did not make estimation before starting the task. Instead, I wrote down how long I thought each task took after completing the issue. I think estimating effort before starting a task would have been beneficial even if my estimates were inaccurate. It would have allowed me to compare how long I expected a task to take against how long it actually took. For example, I sometimes encountered unexpected errors that required additional troubleshooting. Having an initial estimate would have helped me recognize which tasks took longer than expected and understand why. It also would have helped me plan my time better when working on future issues.
