@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Reflection on AI"
+title: "Efficiency at What Cost? My Reflection on AI"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-13
 published: true
